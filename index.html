@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Saran V A | Java Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Saran V A — Java Developer skilled in Core Java, JDBC, and MySQL. Projects, education, and achievements." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">SV</div>
+      <div>
+        <strong>Saran V A</strong><br />
+        <span style="font-size: 13px; color: var(--muted)">Java Developer</span>
+      </div>
+    </div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+      <button class="theme-toggle" id="theme-toggle">🌗</button>
+    </nav>
+  </header>
+
+  <section class="hero" id="about">
+    <div class="intro">
+      <h1>Hi, I'm <span style="color: var(--accent)">Saran V A</span></h1>
+      <p>
+        Enthusiastic Java Developer (Fresher) with strong knowledge of Core Java,
+        OOP, Data Structures, and SQL. Experienced in JDBC, Git/GitHub, and
+        building console-based projects. Passionate about problem-solving and
+        developing efficient, real-world software.
+      </p>
+      <div class="cta">
+        <a href="#projects" class="btn">View My Projects</a>
+        <a href="https://github.com/SARAN006-pro" target="_blank" class="btn btn-outline">Visit GitHub</a>
+        <a href="mailto:saran006va@gmail.com" class="btn btn-outline">Hire Me</a>
+      </div>
+    </div>
+    <div class="avatar">
+      <img src="my_pic_main.png" alt="Photo of Saran V A" />
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project">
+        <h3>Library Management System</h3>
+        <p>Console-based system using Java, JDBC, and MySQL to manage books and members efficiently using OOP and HashMap principles.</p>
+        <a href="https://github.com/SARAN006-pro/LibraryManagementSystem" target="_blank" class="btn">View Project</a>
+      </div>
+      <div class="project">
+        <h3>Stock Portfolio Tracker</h3>
+        <p>Java-based console app that tracks portfolio performance using File I/O and ArrayList for data management and profit analysis.</p>
+        <a href="https://github.com/SARAN006-pro/StockPortfolioTracker" target="_blank" class="btn">View Project</a>
+      </div>
+      <div class="project">
+        <h3>Text-Based Adventure Game</h3>
+        <p>Interactive Java console game using loops, conditionals, and ArrayLists for dynamic gameplay and an inventory system.</p>
+        <a href="https://github.com/SARAN006-pro/TextAdventureGame" target="_blank" class="btn">View Project</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Technical & Soft Skills</h2>
+    <div class="skills">
+      <span class="skill">Java</span>
+      <span class="skill">HTML</span>
+      <span class="skill">CSS</span>
+      <span class="skill">JDBC</span>
+      <span class="skill">Spring Boot</span>
+      <span class="skill">MySQL</span>
+      <span class="skill">Git & GitHub</span>
+      <span class="skill">Problem Solving</span>
+      <span class="skill">Time Management</span>
+      <span class="skill">Quick Learner</span>
+    </div>
+  </section>
+
+  <section id="achievements">
+    <h2>Academic Achievements</h2>
+    <ul>
+      <li>Secured Top 5% ranking in department for consecutive semesters.</li>
+      <li>Completed Bachelor of Engineering in Computer Science with distinction (CGPA above 8.0).</li>
+      <li>Awarded Best Mini Project for innovative approach to solving real-world problems.</li>
+      <li>Participated in national-level coding contests (HackerRank / CodeChef) with top percentile ranks.</li>
+      <li>Presented a paper on AI & Data Analytics in a college-level symposium.</li>
+    </ul>
+  </section>
+
+  <section id="education">
+    <h2>Education & Certifications</h2>
+    <p><strong>B.Tech Information Technology</strong>, Rathinam Technical Campus (2023–2027)</p>
+    <p>CGPA: 8.00</p>
+    <p><strong>Certifications:</strong> DSA using Java (GUVI), SQL (DataCamp)</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>📍 Coimbatore, India</p>
+    <p>📞 +91 9345281991</p>
+    <p>📧 <a href="mailto:saran006va@gmail.com">saran006va@gmail.com</a></p>
+    <p>
+      🌐 <a href="https://www.linkedin.com/in/saran-v-a-" target="_blank">LinkedIn</a> |
+      <a href="https://github.com/SARAN006-pro" target="_blank">GitHub</a>
+    </p>
+  </section>
+
+  <footer>
+    © <span id="year"></span> Saran V A — Crafted with passion & precision.
+  </footer>
+
+  <script>
+    // Set current year
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Theme toggle logic
+    const toggle = document.getElementById("theme-toggle");
+    const body = document.body;
+    const savedTheme = localStorage.getItem("theme") || "dark";
+    body.setAttribute("data-theme", savedTheme);
+    toggle.textContent = savedTheme === "dark" ? "🌞" : "🌙";
+
+    toggle.addEventListener("click", () => {
+      const current = body.getAttribute("data-theme");
+      const next = current === "dark" ? "light" : "dark";
+      body.setAttribute("data-theme", next);
+      localStorage.setItem("theme", next);
+      toggle.textContent = next === "dark" ? "🌞" : "🌙";
+    });
+  </script>
+</body>
+</html>
